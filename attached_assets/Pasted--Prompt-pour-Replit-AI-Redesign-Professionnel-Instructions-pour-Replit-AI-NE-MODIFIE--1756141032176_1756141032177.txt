@@ -1,0 +1,47 @@
+# Prompt pour Replit AI - Redesign Professionnel
+
+## Instructions pour Replit AI:
+
+**NE MODIFIE AUCUNE FONCTIONNALITÉ - GARDE TOUT LE CODE FONCTIONNEL TEL QUEL**
+
+Redesigne uniquement l'interface visuelle de mon application en t'inspirant des plus grandes entreprises tech mondiales comme:
+
+### Styles d'inspiration:
+- **Apple**: Design minimaliste, espaces blancs, typographie clean, coins arrondis subtils
+- **Google**: Material Design, couleurs vives mais équilibrées, shadows douces, animations fluides  
+- **Microsoft**: Fluent Design, glassmorphism léger, couleurs modernes, grilles propres
+- **Meta**: Interface moderne, contraste élevé, navigation intuitive
+- **Stripe**: Design ultra-clean, couleurs neutres avec accents, spacing parfait
+
+### Palette de couleurs à utiliser (3 couleurs uniquement):
+- **Couleur principale**: Blanc (#FFFFFF) - couleur dominante pour le background
+- **Couleur secondaire**: Bleu foncé (#1E40AF) - pour les éléments importants et CTA
+- **Couleur d'accent**: Gris (#6B7280) - pour le texte et éléments secondaires
+
+**Design minimaliste avec maximum 3 couleurs seulement!**
+
+### Améliorations design à appliquer:
+1. **Typography**: Utilise des polices modernes (Inter, Roboto, ou system fonts)
+2. **Spacing**: Espaces cohérents et respirants entre les éléments
+3. **Cards/Containers**: Ombres subtiles, borders radius de 8-12px
+4. **Boutons**: Design moderne avec hover effects et states clairs
+5. **Forms**: Inputs avec focus states, labels flottants si possible
+6. **Navigation**: Menu clean et intuitif
+7. **Icons**: Utilise des icônes modernes et cohérentes
+8. **Responsive**: Assure-toi que c'est mobile-friendly
+
+### Ce que tu DOIS garder intact:
+- Toute la logique JavaScript/Python/backend
+- Les fonctionnalités existantes
+- Les routes et endpoints
+- Les bases de données et requêtes
+- Tous les event listeners et interactions
+
+### Ce que tu peux modifier:
+- HTML structure pour améliorer la présentation
+- CSS/styles complètement 
+- Ajout de classes pour styling
+- Organisation visuelle des éléments
+- Animations CSS (subtiles et performantes)
+
+**IMPORTANT**: Teste que tout fonctionne exactement comme avant après le redesign!

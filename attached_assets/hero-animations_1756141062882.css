@@ -1,0 +1,321 @@
+/* Hero Section Advanced Animations */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Enhanced Glow Orbs */
+.hero .glow-orb {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(37, 99, 235, 0.15) 0%, transparent 70%);
+    animation: heroGlowPulse 8s ease-in-out infinite;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.hero .glow-orb:nth-child(1) {
+    width: 300px;
+    height: 300px;
+    top: 5%;
+    left: 5%;
+    animation-delay: 0s;
+    background: radial-gradient(circle, rgba(37, 99, 235, 0.2) 0%, transparent 70%);
+}
+
+.hero .glow-orb:nth-child(2) {
+    width: 200px;
+    height: 200px;
+    top: 60%;
+    right: 10%;
+    animation-delay: -3s;
+    background: radial-gradient(circle, rgba(100, 116, 139, 0.15) 0%, transparent 70%);
+}
+
+.hero .glow-orb:nth-child(3) {
+    width: 250px;
+    height: 250px;
+    bottom: 15%;
+    left: 15%;
+    animation-delay: -6s;
+    background: radial-gradient(circle, rgba(37, 99, 235, 0.1) 0%, transparent 70%);
+}
+
+@keyframes heroGlowPulse {
+    0%, 100% {
+        opacity: 0.3;
+        transform: scale(1) rotate(0deg);
+    }
+    33% {
+        opacity: 0.6;
+        transform: scale(1.3) rotate(120deg);
+    }
+    66% {
+        opacity: 0.4;
+        transform: scale(1.1) rotate(240deg);
+    }
+}
+
+/* Enhanced Morphing Shapes */
+.hero .morph-shape {
+    position: absolute;
+    background: var(--color-primary-accent);
+    opacity: 0.08;
+    animation: heroMorphShape 12s ease-in-out infinite;
+}
+
+.hero .morph-shape:nth-child(4) {
+    width: 120px;
+    height: 120px;
+    top: 25%;
+    right: 20%;
+    animation-delay: 0s;
+}
+
+.hero .morph-shape:nth-child(5) {
+    width: 80px;
+    height: 80px;
+    bottom: 30%;
+    right: 25%;
+    animation-delay: -6s;
+}
+
+@keyframes heroMorphShape {
+    0%, 100% {
+        border-radius: 50%;
+        transform: scale(1) rotate(0deg);
+        background: var(--color-primary-accent);
+    }
+    16.66% {
+        border-radius: 25%;
+        transform: scale(1.2) rotate(60deg);
+        background: var(--color-secondary-accent);
+    }
+    33.33% {
+        border-radius: 0%;
+        transform: scale(0.9) rotate(120deg);
+        background: var(--color-primary-accent);
+    }
+    50% {
+        border-radius: 25%;
+        transform: scale(1.1) rotate(180deg);
+        background: var(--color-secondary-accent);
+    }
+    66.66% {
+        border-radius: 0%;
+        transform: scale(0.8) rotate(240deg);
+        background: var(--color-primary-accent);
+    }
+    83.33% {
+        border-radius: 25%;
+        transform: scale(1.3) rotate(300deg);
+        background: var(--color-secondary-accent);
+    }
+}
+
+/* Enhanced Floating Elements */
+.hero .floating-element {
+    position: absolute;
+    background: rgba(37, 99, 235, 0.1);
+    border-radius: 50%;
+    animation: heroFloat 10s ease-in-out infinite;
+    z-index: -1;
+}
+
+.hero .floating-element:nth-child(6) {
+    width: 15px;
+    height: 15px;
+    top: 20%;
+    left: 20%;
+    animation-delay: 0s;
+    animation-duration: 8s;
+}
+
+.hero .floating-element:nth-child(7) {
+    width: 12px;
+    height: 12px;
+    top: 70%;
+    left: 30%;
+    animation-delay: -2s;
+    animation-duration: 10s;
+}
+
+.hero .floating-element:nth-child(8) {
+    width: 18px;
+    height: 18px;
+    top: 40%;
+    right: 30%;
+    animation-delay: -4s;
+    animation-duration: 9s;
+}
+
+.hero .floating-element:nth-child(9) {
+    width: 10px;
+    height: 10px;
+    bottom: 40%;
+    left: 40%;
+    animation-delay: -6s;
+    animation-duration: 11s;
+}
+
+.hero .floating-element:nth-child(10) {
+    width: 14px;
+    height: 14px;
+    top: 60%;
+    right: 15%;
+    animation-delay: -8s;
+    animation-duration: 7s;
+}
+
+@keyframes heroFloat {
+    0%, 100% {
+        transform: translateY(0px) translateX(0px) rotate(0deg);
+        opacity: 0.6;
+    }
+    25% {
+        transform: translateY(-25px) translateX(15px) rotate(90deg);
+        opacity: 0.8;
+    }
+    50% {
+        transform: translateY(-15px) translateX(-10px) rotate(180deg);
+        opacity: 0.4;
+    }
+    75% {
+        transform: translateY(-30px) translateX(20px) rotate(270deg);
+        opacity: 0.9;
+    }
+}
+
+/* Enhanced Hero Content */
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1.neon-glow {
+    animation: heroTitleGlow 4s ease-in-out infinite alternate;
+    text-shadow: 
+        0 0 10px var(--color-primary-accent),
+        0 0 20px var(--color-primary-accent),
+        0 0 30px var(--color-primary-accent),
+        0 0 40px var(--color-primary-accent);
+}
+
+@keyframes heroTitleGlow {
+    from {
+        text-shadow: 
+            0 0 10px var(--color-primary-accent),
+            0 0 20px var(--color-primary-accent),
+            0 0 30px var(--color-primary-accent),
+            0 0 40px var(--color-primary-accent);
+    }
+    to {
+        text-shadow: 
+            0 0 5px var(--color-primary-accent),
+            0 0 10px var(--color-primary-accent),
+            0 0 15px var(--color-primary-accent),
+            0 0 25px var(--color-primary-accent);
+    }
+}
+
+.hero .hero-subtitle.magnetic-text {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.hero .hero-subtitle.magnetic-text:hover {
+    transform: scale(1.05);
+    color: var(--color-primary-accent);
+}
+
+/* Enhanced Liquid Button */
+.hero .liquid-btn {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hero .liquid-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.4) 0%, transparent 70%);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.6s ease, height 0.6s ease;
+}
+
+.hero .liquid-btn:hover::before {
+    width: 400px;
+    height: 400px;
+}
+
+.hero .liquid-btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 
+        0 15px 35px rgba(37, 99, 235, 0.4),
+        0 0 20px rgba(37, 99, 235, 0.2);
+}
+
+/* Typing Effect Enhancement */
+.hero .typing-effect {
+    border-right: 3px solid var(--color-primary-accent);
+    white-space: nowrap;
+    overflow: hidden;
+    animation: typing 3s steps(40, end), blink-caret 0.75s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent; }
+    50% { border-color: var(--color-primary-accent); }
+}
+
+/* Responsive Hero Animations */
+@media (max-width: 768px) {
+    .hero .glow-orb {
+        width: 150px !important;
+        height: 150px !important;
+    }
+    
+    .hero .morph-shape {
+        width: 60px !important;
+        height: 60px !important;
+    }
+    
+    .hero .floating-element {
+        width: 8px !important;
+        height: 8px !important;
+    }
+    
+    .hero .typing-effect {
+        white-space: normal;
+        animation: none;
+        border-right: none;
+    }
+}
+
+/* Performance Optimizations */
+@media (prefers-reduced-motion: reduce) {
+    .hero .glow-orb,
+    .hero .morph-shape,
+    .hero .floating-element,
+    .hero h1.neon-glow,
+    .hero .liquid-btn::before {
+        animation: none;
+        transform: none;
+    }
+    
+    .hero .typing-effect {
+        animation: none;
+        border-right: none;
+    }
+}

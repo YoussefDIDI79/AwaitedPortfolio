@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SparkBubble - Digital Experiences That Matter</title>
+    <meta name="description" content="We create digital experiences that matter. SparkBubble is a premium design agency crafting meaningful digital solutions.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23007aff'/%3E%3Ctext x='50' y='65' font-family='system-ui' font-size='40' font-weight='600' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/theme-variables.css">
+    <link rel="stylesheet" href="css/premium-footer.css">
+    <link rel="stylesheet" href="css/layout.css">
+    
+    <!-- Critical CSS Inline -->
+    <style>
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    color: #000000;
+    background: #ffffff;
+    overflow-x: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+}        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(210, 210, 215, 0.3);
+        }
+        
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 2rem;
+        }
+        
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 600;
+            line-height: 1.1;
+            margin-bottom: 3rem;
+            max-width: 800px;
+        }
+
+        .main {
+            flex: 1;
+        }
+
+        .footer {
+            margin-top: auto;
+        }
+
+        html {
+            height: 100%;
+        }
+
+        /* Ensure no white space below footer */
+        body::after {
+            content: '';
+            display: block;
+            height: 0;
+        }
+
+        /* Remove any potential margins that could cause white space */
+        * {
+            box-sizing: border-box;
+        }
+
+        body, html {
+            overflow-x: hidden;
+        }
+    </style>
+    
+    <!-- Non-critical CSS -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/premium-hero.css">
+    <link rel="stylesheet" href="css/premium-hero-enhanced.css">
+    <link rel="stylesheet" href="css/enhanced-sections.css">
+    <link rel="stylesheet" href="css/moving-banner.css">
+    <link rel="stylesheet" href="css/floating-elements.css">
+    <link rel="stylesheet" href="css/fullstack-animation.css">
+    
+    <!-- Premium SF Pro Font -->
+    <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/sf-pro-display">
+    <!-- Fallback Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Critical CSS Inline -->    <!-- Preload critical resources -->
+    <link rel="preload" href="js/main.js" as="script">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <a href="index.html" class="brand-link">SparkBubble</a>
+            </div>
+            <div class="nav-menu">
+                <a href="about.html" class="nav-link">About</a>
+                <a href="work.html" class="nav-link">Work</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="contact.html" class="btn-primary nav-cta">Let's Talk →</a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Moving Banner Below Header -->
+    <div class="moving-banner">
+        <div class="banner-content">
+            <div class="banner-text">
+                <span class="banner-item">🚀 Smart Inventory Management</span>
+                <span class="banner-item">📊 Real-Time Analytics</span>
+                <span class="banner-item">⚡ Lightning Fast Performance</span>
+                <span class="banner-item">🎯 Precision Tracking</span>
+                <span class="banner-item">🌟 Award-Winning Platform</span>
+                <span class="banner-item">🔥 Advanced Technology</span>
+                <span class="banner-item">💎 Enterprise Grade</span>
+                <span class="banner-item">🚀 Smart Inventory Management</span>
+                <span class="banner-item">📊 Real-Time Analytics</span>
+                <span class="banner-item">⚡ Lightning Fast Performance</span>
+                <span class="banner-item">🎯 Precision Tracking</span>
+                <span class="banner-item">🌟 Award-Winning Platform</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <div class="mobile-menu-content">
+            <a href="about.html" class="mobile-nav-link">About</a>
+            <a href="work.html" class="mobile-nav-link">Work</a>
+            <a href="contact.html" class="mobile-nav-link">Contact</a>
+            <a href="contact.html" class="btn-primary mobile-cta">Let's Talk →</a>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Main Content Wrapper -->
+    <main class="main">
+    <!-- Premium Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <!-- Left Content -->
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-icon">📦</span>
+                    <span>Smart Inventory Management</span>
+                </div>
+                <h1>Welcome to StockTrack</h1>
+                <p>The intelligent inventory management system that helps you track products and manage your stock with exceptional efficiency and real-time insights.</p>
+                <div class="hero-buttons">
+                    <a href="#features" class="btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        Get Started
+                    </a>
+                    <a href="#about" class="btn-secondary">
+                        <i class="fas fa-chart-line"></i>
+                        View Demo
+                    </a>
+                </div>
+                <div class="stats-strip">
+                    <div class="stat-group">
+                        <span class="stat-value">99.9%</span>
+                        <span class="stat-desc">uptime</span>
+                    </div>
+                    <div class="stat-group">
+                        <span class="stat-value">10K+</span>
+                        <span class="stat-desc">products</span>
+                    </div>
+                    <div class="stat-group">
+                        <span class="stat-value">24/7</span>
+                        <span class="stat-desc">support</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Animation Card -->
+            <div class="hero-animation">
+                <div class="dev-card">
+                    <div class="card-header">
+                        <div class="window-controls">
+                            <span class="control red"></span>
+                            <span class="control yellow"></span>
+                            <span class="control green"></span>
+                        </div>
+                        <span class="file-name">StockTrack.jsx</span>
+                    </div>
+
+                    <div class="code-content">
+                        <div class="code-line">
+                            <span class="line-number">1</span>
+                            <span class="code-element">&lt;div className="inventory"&gt;</span>
+                        </div>
+                        <div class="code-line">
+                            <span class="line-number">2</span>
+                            <span class="code-element">const trackStock = () =&gt; {</span>
+                        </div>
+                        <div class="code-line">
+                            <span class="line-number">3</span>
+                            <span class="code-element">  return innovation.active</span>
+                        </div>
+                        <div class="code-line">
+                            <span class="line-number">4</span>
+                            <span class="code-element">}</span>
+                        </div>
+                    </div>
+
+                    <div class="tech-stack">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Express</span>
+                        <span class="tech-tag">Socket.io</span>
+                        <span class="tech-tag">TypeScript</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <!-- Background Animation Elements -->
+        <div class="section-bg">
+            <div class="gradient-orb service-orb-1"></div>
+            <div class="gradient-orb service-orb-2"></div>
+        </div>
+
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-badge">
+                    <span class="badge-icon">🚀</span>
+                    <span>Our Expertise</span>
+                </div>
+                <h2 class="section-title">What We Do</h2>
+                <p class="section-subtitle">Full-stack development with AI/ML expertise that transforms your digital vision into reality</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-in tilt-card stagger-reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3 class="magnetic-text">Web Development</h3>
+                    <p>Modern, responsive websites built with React and Node.js</p>
+                </div>
+                <div class="service-card fade-in tilt-card stagger-reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 19c-5 0-8-3-8-7s3-7 8-7 8 3 8 7-3 7-8 7"/>
+                            <path d="m8 19 2-7 6-6"/>
+                            <path d="M16 19c5 0 8-3 8-7s-3-7-8-7"/>
+                        </svg>
+                    </div>
+                    <h3 class="magnetic-text">AI & Machine Learning</h3>
+                    <p>Custom AI solutions using Python, TensorFlow, and advanced NLP</p>
+                </div>
+                <div class="service-card fade-in tilt-card stagger-reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16,18 22,12 16,6"/>
+                            <polyline points="8,6 2,12 8,18"/>
+                        </svg>
+                    </div>
+                    <h3 class="magnetic-text">API Development</h3>
+                    <p>RESTful APIs and backend services with Flask and Express.js</p>
+                </div>
+                <div class="service-card fade-in tilt-card stagger-reveal">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="magnetic-text">Data Analysis</h3>
+                    <p>Sentiment analysis, trend prediction, and data visualization</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Process Section -->
+    <section class="process">
+        <!-- Background Animation Elements -->
+        <div class="section-bg">
+            <div class="gradient-orb process-orb-1"></div>
+            <div class="gradient-orb process-orb-2"></div>
+
+            <!-- Full Stack Development Moving Background -->
+            <div class="fullstack-moving-bg">
+                <!-- Frontend Technologies -->
+                <div class="tech-particle frontend-1">React.js • Vue.js • Angular</div>
+                <div class="tech-particle frontend-2">HTML5 • CSS3 • JavaScript ES6+</div>
+                <div class="tech-particle frontend-3">TypeScript • Sass • Tailwind CSS</div>
+
+                <!-- Backend Technologies -->
+                <div class="tech-particle backend-1">Node.js • Express.js • Python</div>
+                <div class="tech-particle backend-2">Flask • Django • PHP Laravel</div>
+                <div class="tech-particle backend-3">RESTful APIs • GraphQL • Microservices</div>
+
+                <!-- Database & Tools -->
+                <div class="tech-particle tools-1">MongoDB • PostgreSQL • MySQL</div>
+                <div class="tech-particle tools-2">Docker • AWS • Git • CI/CD</div>
+                <div class="tech-particle tools-3">AI/ML • TensorFlow • Data Analytics</div>
+            </div>
+
+            <div class="floating-code-elements">
+                <div class="code-snippet">{ }</div>
+                <div class="code-snippet">&lt;/&gt;</div>
+                <div class="code-snippet">( )</div>
+                <div class="code-snippet">[ ]</div>
+                <div class="code-snippet">const</div>
+                <div class="code-snippet">function</div>
+                <div class="code-snippet">import</div>
+                <div class="code-snippet">export</div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-badge">
+                    <span class="badge-icon">⚡</span>
+                    <span>Our Methodology</span>
+                </div>
+                <h2 class="section-title">Our Process</h2>
+                <p class="section-subtitle">How we bring your digital vision to life through our proven methodology</p>
+            </div>
+            <div class="process-flow">
+                <div class="process-step fade-in stagger-reveal">
+                    <div class="step-visual">
+                        <div class="step-number">01</div>
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                                <path d="M8 9h8"/>
+                                <path d="M8 13h6"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="step-content">
+                        <h3 class="title-bright-white">Discovery & Analysis</h3>
+                        <p class="description-light-white">We dive deep into your business goals, target audience, and technical requirements. Through comprehensive research and stakeholder interviews, we understand your vision and define project scope.</p>
+                        <div class="step-details">
+                            <span class="detail-item tag-soft-white">Requirements Gathering</span>
+                            <span class="detail-item tag-soft-white">Market Research</span>
+                            <span class="detail-item tag-soft-white">Technical Assessment</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process-step fade-in stagger-reveal">
+                    <div class="step-visual">
+                        <div class="step-number">02</div>
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="step-content">
+                        <h3 class="title-bright-white">Strategy & Architecture</h3>
+                        <p class="description-light-white">We develop a comprehensive technical strategy and system architecture. This includes technology stack selection, database design, API planning, and creating a detailed development roadmap.</p>
+                        <div class="step-details">
+                            <span class="detail-item tag-soft-white">System Architecture</span>
+                            <span class="detail-item tag-soft-white">Technology Stack</span>
+                            <span class="detail-item tag-soft-white">Development Roadmap</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process-step fade-in stagger-reveal">
+                    <div class="step-visual">
+                        <div class="step-number">03</div>
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                <circle cx="8.5" cy="8.5" r="1.5"/>
+                                <polyline points="21,15 16,10 5,21"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="step-content">
+                        <h3 class="title-bright-white">Design & Prototyping</h3>
+                        <p class="description-light-white">We create beautiful, functional user experiences with modern UI/UX design principles. From wireframes to high-fidelity prototypes, we ensure every interaction is intuitive and engaging.</p>
+                        <div class="step-details">
+                            <span class="detail-item tag-soft-white">UI/UX Design</span>
+                            <span class="detail-item tag-soft-white">Interactive Prototypes</span>
+                            <span class="detail-item tag-soft-white">Design Systems</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process-step fade-in stagger-reveal">
+                    <div class="step-visual">
+                        <div class="step-number">04</div>
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="16,18 22,12 16,6"/>
+                                <polyline points="8,6 2,12 8,18"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="step-content">
+                        <h3 class="title-bright-white">Development & Integration</h3>
+                        <p class="description-light-white">Our full-stack development brings your vision to life. We build robust frontend interfaces, scalable backend systems, and integrate AI/ML capabilities using modern technologies and best practices.</p>
+                        <div class="step-details">
+                            <span class="detail-item tag-soft-white">Frontend Development</span>
+                            <span class="detail-item tag-soft-white">Backend APIs</span>
+                            <span class="detail-item tag-soft-white">AI/ML Integration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process-step fade-in stagger-reveal">
+                    <div class="step-visual">
+                        <div class="step-number">05</div>
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22,4 12,14.01 9,11.01"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="step-content">
+                        <h3 class="title-bright-white">Testing & Launch</h3>
+                        <p class="description-light-white">We rigorously test every component, optimize performance, and ensure security. After thorough quality assurance, we deploy your solution and provide ongoing support and maintenance.</p>
+                        <div class="step-details">
+                            <span class="detail-item tag-soft-white">Quality Assurance</span>
+                            <span class="detail-item tag-soft-white">Performance Optimization</span>
+                            <span class="detail-item tag-soft-white">Deployment & Support</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="section-bg">
+            <div class="gradient-orb why-orb-1"></div>
+            <div class="gradient-orb why-orb-2"></div>
+        </div>
+        <div class="container">
+            <div class="section-header fade-in">
+                <div class="section-badge">
+                    <span class="badge-icon">🏆</span>
+                    <span>Why Choose Us</span>
+                </div>
+                <h2 class="section-title">Why Choose Us</h2>
+                <p class="section-subtitle">Technical expertise combined with proven AI project experience and innovative solutions</p>
+            </div>
+            <div class="reasons-grid">
+                <div class="reason-item fade-in">
+                    <div class="reason-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 19c-5 0-8-3-8-7s3-7 8-7 8 3 8 7-3 7-8 7"/>
+                            <path d="m8 19 2-7 6-6"/>
+                            <path d="M16 19c5 0 8-3 8-7s-3-7-8-7"/>
+                        </svg>
+                    </div>
+                    <h3>AI Expertise</h3>
+                    <p>Deep knowledge in machine learning, NLP, and deep learning models</p>
+                </div>
+                <div class="reason-item fade-in">
+                    <div class="reason-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Full-Stack Development</h3>
+                    <p>Complete solutions from frontend to backend with modern technologies</p>
+                </div>
+                <div class="reason-item fade-in">
+                    <div class="reason-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22,4 12,14.01 9,11.01"/>
+                        </svg>
+                    </div>
+                    <h3>Proven Results</h3>
+                    <p>Successfully delivered AI projects including sentiment analysis and trend prediction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Offer Section -->
+    <section class="what-we-offer">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>What I Offer</h2>
+                <p class="section-subtitle">Advanced solutions combining web development and artificial intelligence</p>
+            </div>
+            <div class="offer-grid">
+                <div class="offer-item fade-in">
+                    <div class="offer-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3>Modern Web Apps</h3>
+                    <p>React-based applications with responsive design and modern UI/UX</p>
+                </div>
+                <div class="offer-item fade-in">
+                    <div class="offer-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 19c-5 0-8-3-8-7s3-7 8-7 8 3 8 7-3 7-8 7"/>
+                            <path d="m8 19 2-7 6-6"/>
+                            <path d="M16 19c5 0 8-3 8-7s-3-7-8-7"/>
+                        </svg>
+                    </div>
+                    <h3>AI Solutions</h3>
+                    <p>Custom machine learning models for sentiment analysis and trend prediction</p>
+                </div>
+                <div class="offer-item fade-in">
+                    <div class="offer-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Backend APIs</h3>
+                    <p>Robust RESTful APIs built with Flask and Express.js</p>
+                </div>
+                <div class="offer-item fade-in">
+                    <div class="offer-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22,4 12,14.01 9,11.01"/>
+                        </svg>
+                    </div>
+                    <h3>Data Analytics</h3>
+                    <p>Real-time data analysis and visualization solutions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="technologies">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Technologies We Use</h2>
+                <p class="section-subtitle">Modern tools to build reliable websites</p>
+            </div>
+            <div class="tech-grid-modern">
+                <div class="tech-item-modern fade-in" data-percentage="95">
+                    <div class="tech-header">
+                        <div class="tech-icon">⚛️</div>
+                        <div class="tech-info">
+                            <span class="tech-name">React</span>
+                            <span class="tech-percentage-display">95%</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="95"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-item-modern fade-in" data-percentage="90">
+                    <div class="tech-header">
+                        <div class="tech-icon">🟢</div>
+                        <div class="tech-info">
+                            <span class="tech-name">Node.js</span>
+                            <span class="tech-percentage-display">90%</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="90"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-item-modern fade-in" data-percentage="85">
+                    <div class="tech-header">
+                        <div class="tech-icon">🚂</div>
+                        <div class="tech-info">
+                            <span class="tech-name">Express.js</span>
+                            <span class="tech-percentage-display">85%</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="85"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-item-modern fade-in" data-percentage="80">
+                    <div class="tech-header">
+                        <div class="tech-icon">💨</div>
+                        <div class="tech-info">
+                            <span class="tech-name">Tailwind CSS</span>
+                            <span class="tech-percentage-display">80%</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="80"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-item-modern fade-in" data-percentage="80">
+                    <div class="tech-header">
+                        <div class="tech-icon">🗄️</div>
+                        <div class="tech-info">
+                            <span class="tech-name">NoSQL</span>
+                            <span class="tech-percentage-display">80%</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="80"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-item-modern fade-in" data-percentage="75">
+                    <div class="tech-header">
+                        <div class="tech-icon">🐳</div>
+                        <div class="tech-info">
+                            <span class="tech-name">Docker</span>
+                            <span class="tech-percentage-display">75%</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="75"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-item-modern fade-in" data-percentage="85">
+                    <div class="tech-header">
+                        <div class="tech-icon">📘</div>
+                        <div class="tech-info">
+                            <span class="tech-name">TypeScript</span>
+                            <span class="tech-percentage-display">85%</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="85"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-item-modern fade-in" data-percentage="80">
+                    <div class="tech-header">
+                        <div class="tech-icon">🎨</div>
+                        <div class="tech-info">
+                            <span class="tech-name">UI/UX Design</span>
+                            <span class="tech-percentage-display">80%</span>
+                        </div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-width="80"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Process Section -->
+    <section class="our-process">
+        <div class="container">
+            <div class="process-header fade-in">
+                <h2>Our Process</h2>
+                <p class="process-subtitle">How we bring ideas to life</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step fade-in" data-step="01">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                                <path d="M8 9h8"/>
+                                <path d="M8 13h6"/>
+                            </svg>
+                        </div>
+                        <h3>Discovery</h3>
+                        <p>We dive deep into your business goals and user needs</p>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                
+                <div class="process-step fade-in" data-step="02">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3>Strategy</h3>
+                        <p>We develop a comprehensive plan and roadmap</p>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                
+                <div class="process-step fade-in" data-step="03">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                <circle cx="8.5" cy="8.5" r="1.5"/>
+                                <polyline points="21,15 16,10 5,21"/>
+                            </svg>
+                        </div>
+                        <h3>Design</h3>
+                        <p>We create beautiful and functional user experiences</p>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                
+                <div class="process-step fade-in" data-step="04">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22,4 12,14.01 9,11.01"/>
+                            </svg>
+                        </div>
+                        <h3>Deliver</h3>
+                        <p>We build, test, and launch your digital solution</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="social-proof">
+        <div class="container">
+            <p class="social-proof-title">Trusted by forward-thinking companies</p>
+            <div class="client-logos">
+                <div class="client-logo">
+                    <div class="logo-placeholder">
+                        <span>Local Business</span>
+                    </div>
+                </div>
+                <div class="client-logo">
+                    <div class="logo-placeholder">
+                        <span>Startup</span>
+                    </div>
+                </div>
+                <div class="client-logo">
+                    <div class="logo-placeholder">
+                        <span>E-commerce</span>
+                    </div>
+                </div>
+                <div class="client-logo">
+                    <div class="logo-placeholder">
+                        <span>Restaurant</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Frequently Asked Questions</h2>
+                <p class="section-subtitle">Everything you need to know about working with us</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item fade-in">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How long does a typical project take?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6,9 12,15 18,9"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most projects take between 4-12 weeks depending on complexity. We provide detailed timelines during our initial consultation.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What's included in your design process?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6,9 12,15 18,9"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our process includes discovery, wireframing, design, development, testing, and launch. You'll receive regular updates throughout.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Do you offer ongoing support?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6,9 12,15 18,9"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We offer various support packages including maintenance, updates, and technical assistance post-launch.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What's your pricing structure?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6,9 12,15 18,9"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We offer both fixed-price and hourly billing options. Projects start at $10,000 with payment plans available.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta">
+        <!-- Background Animation Elements -->
+        <div class="glow-orb"></div>
+        <div class="morph-shape"></div>
+        
+        <div class="container">
+            <div class="cta-content fade-in">
+                <h2 class="neon-glow">Ready to Transform Your Digital Presence?</h2>
+                <p class="magnetic-text">Join the 250+ companies that trust SparkBubble with their digital experiences.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn-primary btn-large liquid-btn">Start Your Project →</a>
+                    <a href="work.html" class="btn-secondary">View Our Work</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-brand-section">
+                    <h3 class="footer-brand">SparkBubble</h3>
+                    <p class="footer-description">
+                        Creating digital experiences that inspire, engage, and transform. Let's build something amazing together.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:hello@sparkbubble.com" class="social-link" aria-label="Email">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2" fill="none"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-nav">
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#">Web Design</a></li>
+                            <li><a href="#">Development</a></li>
+                            <li><a href="#">Brand Identity</a></li>
+                            <li><a href="#">Digital Strategy</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="work.html">Our Work</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="#">Careers</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Case Studies</a></li>
+                            <li><a href="#">Free Tools</a></li>
+                            <li><a href="#">Support</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SparkBubble. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+    <script src="js/scroll.js" defer></script>
+    <script src="js/advanced-animations.js" defer></script>
+    <script src="js/enhanced-animations.js" defer></script>
+    <script src="js/moving-banner.js" defer></script>
+    <script src="js/floating-elements.js" defer></script>
+
+    <!-- Modern Progress Animation -->
+    <script>
+        // Animate progress bars
+        function animateProgressBars() {
+            const progressFills = document.querySelectorAll('.progress-fill');
+
+            progressFills.forEach((fill, index) => {
+                const width = parseInt(fill.getAttribute('data-width'));
+
+                // Set initial state
+                fill.style.width = '0%';
+
+                // Animate to final state with staggered delay
+                setTimeout(() => {
+                    fill.style.width = width + '%';
+                }, index * 200 + 300);
+            });
+        }
+
+        // Animate percentage numbers
+        function animatePercentageNumbers() {
+            const percentageDisplays = document.querySelectorAll('.tech-percentage-display');
+
+            percentageDisplays.forEach((display, index) => {
+                const targetValue = parseInt(display.textContent);
+                let currentValue = 0;
+
+                setTimeout(() => {
+                    const increment = targetValue / 60; // 60 frames for smooth animation
+                    const timer = setInterval(() => {
+                        currentValue += increment;
+                        if (currentValue >= targetValue) {
+                            currentValue = targetValue;
+                            clearInterval(timer);
+                        }
+                        display.textContent = Math.round(currentValue) + '%';
+                    }, 33); // ~30fps
+                }, index * 200 + 300);
+            });
+        }
+
+        // Intersection Observer for animation trigger
+        const observerOptions = {
+            threshold: 0.3,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateProgressBars();
+                    animatePercentageNumbers();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Start observing when DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            const techSection = document.querySelector('.technologies');
+            if (techSection) {
+                observer.observe(techSection);
+            }
+        });
+    </script>
+</body>
+</html>
