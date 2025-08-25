@@ -1,4 +1,4 @@
-import { Code, Database, Palette, BarChart3 } from "lucide-react";
+import { Code, Database, Palette, BarChart3, Globe } from "lucide-react";
 
 export default function Technologies() {
   const techCategories = [
@@ -73,47 +73,82 @@ export default function Technologies() {
 
         {/* Complete Tech Stack */}
         <div className="mt-20">
-          <div className="bg-gradient-to-br from-brand-blue to-blue-700 rounded-3xl p-12 text-center relative overflow-hidden">
-            {/* Background Pattern */}
-            <div className="absolute inset-0 opacity-10">
-              <div className="absolute top-10 left-10 w-20 h-20 border border-white rounded-full"></div>
-              <div className="absolute top-32 right-16 w-16 h-16 border border-white rounded-full"></div>
-              <div className="absolute bottom-16 left-20 w-12 h-12 border border-white rounded-full"></div>
-              <div className="absolute bottom-20 right-10 w-24 h-24 border border-white rounded-full"></div>
+          <div className="bg-white rounded-3xl p-12 shadow-xl border border-gray-100 relative overflow-hidden">
+            {/* Full-Stack Visual Elements */}
+            <div className="absolute inset-0 opacity-5">
+              <div className="absolute top-8 left-8 w-16 h-16 border-2 border-brand-blue rounded-lg transform rotate-12"></div>
+              <div className="absolute top-16 right-12 w-12 h-12 border-2 border-brand-blue rounded-full"></div>
+              <div className="absolute bottom-12 left-16 w-20 h-20 border-2 border-brand-blue rounded-lg transform -rotate-6"></div>
+              <div className="absolute bottom-8 right-8 w-14 h-14 border-2 border-brand-blue rounded-full"></div>
             </div>
             
-            <div className="relative z-10">
-              <h3 className="text-3xl font-bold text-white mb-4">Complete Technology Stack</h3>
-              <p className="text-blue-100 mb-12 max-w-2xl mx-auto">
-                Powerful technologies we use to build exceptional digital solutions
+            <div className="relative z-10 text-center">
+              <h3 className="text-3xl font-bold text-gray-900 mb-4">Complete Full-Stack Technology</h3>
+              <p className="text-brand-gray mb-12 max-w-2xl mx-auto">
+                End-to-end development capabilities from frontend user interfaces to backend systems and cloud deployment
               </p>
               
-              <div className="grid md:grid-cols-3 gap-8">
-                <div className="space-y-4">
-                  <h4 className="text-lg font-semibold text-white mb-4">Frontend</h4>
+              {/* Full-Stack Layers Visualization */}
+              <div className="mb-12">
+                <div className="flex justify-center items-center space-x-8 mb-8">
+                  <div className="text-center">
+                    <div className="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mb-3">
+                      <Globe className="w-8 h-8 text-brand-blue" />
+                    </div>
+                    <div className="text-sm font-semibold text-gray-900">Frontend</div>
+                  </div>
+                  <div className="w-8 h-0.5 bg-brand-blue"></div>
+                  <div className="text-center">
+                    <div className="w-16 h-16 bg-green-100 rounded-xl flex items-center justify-center mb-3">
+                      <Database className="w-8 h-8 text-green-600" />
+                    </div>
+                    <div className="text-sm font-semibold text-gray-900">Backend</div>
+                  </div>
+                  <div className="w-8 h-0.5 bg-brand-blue"></div>
+                  <div className="text-center">
+                    <div className="w-16 h-16 bg-purple-100 rounded-xl flex items-center justify-center mb-3">
+                      <Database className="w-8 h-8 text-purple-600" />
+                    </div>
+                    <div className="text-sm font-semibold text-gray-900">Database</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="grid md:grid-cols-3 gap-8 text-left">
+                <div className="bg-light-gray rounded-2xl p-6">
+                  <div className="flex items-center mb-4">
+                    <Globe className="w-6 h-6 text-brand-blue mr-3" />
+                    <h4 className="text-lg font-semibold text-gray-900">Frontend Layer</h4>
+                  </div>
                   <div className="space-y-3">
-                    <span className="block bg-white/20 backdrop-blur-sm text-white px-4 py-3 rounded-xl border border-white/30 hover:bg-white/30 transition-colors duration-200">React.js</span>
-                    <span className="block bg-white/20 backdrop-blur-sm text-white px-4 py-3 rounded-xl border border-white/30 hover:bg-white/30 transition-colors duration-200">Vue.js</span>
-                    <span className="block bg-white/20 backdrop-blur-sm text-white px-4 py-3 rounded-xl border border-white/30 hover:bg-white/30 transition-colors duration-200">TypeScript</span>
+                    <div className="bg-white text-gray-700 px-4 py-2 rounded-lg border border-gray-200 font-medium">React.js</div>
+                    <div className="bg-white text-gray-700 px-4 py-2 rounded-lg border border-gray-200 font-medium">Vue.js</div>
+                    <div className="bg-white text-gray-700 px-4 py-2 rounded-lg border border-gray-200 font-medium">TypeScript</div>
                   </div>
                 </div>
                 
-                <div className="space-y-4">
-                  <h4 className="text-lg font-semibold text-white mb-4">Backend</h4>
+                <div className="bg-light-gray rounded-2xl p-6">
+                  <div className="flex items-center mb-4">
+                    <Code className="w-6 h-6 text-green-600 mr-3" />
+                    <h4 className="text-lg font-semibold text-gray-900">Backend Layer</h4>
+                  </div>
                   <div className="space-y-3">
-                    <span className="block bg-white/20 backdrop-blur-sm text-white px-4 py-3 rounded-xl border border-white/30 hover:bg-white/30 transition-colors duration-200">Node.js</span>
-                    <span className="block bg-white/20 backdrop-blur-sm text-white px-4 py-3 rounded-xl border border-white/30 hover:bg-white/30 transition-colors duration-200">Python</span>
-                    <span className="block bg-white/20 backdrop-blur-sm text-white px-4 py-3 rounded-xl border border-white/30 hover:bg-white/30 transition-colors duration-200">Express.js</span>
+                    <div className="bg-white text-gray-700 px-4 py-2 rounded-lg border border-gray-200 font-medium">Node.js</div>
+                    <div className="bg-white text-gray-700 px-4 py-2 rounded-lg border border-gray-200 font-medium">Python</div>
+                    <div className="bg-white text-gray-700 px-4 py-2 rounded-lg border border-gray-200 font-medium">Express.js</div>
                   </div>
                 </div>
                 
-                <div className="space-y-4">
-                  <h4 className="text-lg font-semibold text-white mb-4">Database & Cloud</h4>
+                <div className="bg-light-gray rounded-2xl p-6">
+                  <div className="flex items-center mb-4">
+                    <Database className="w-6 h-6 text-purple-600 mr-3" />
+                    <h4 className="text-lg font-semibold text-gray-900">Data & Cloud</h4>
+                  </div>
                   <div className="space-y-3">
-                    <span className="block bg-white/20 backdrop-blur-sm text-white px-4 py-3 rounded-xl border border-white/30 hover:bg-white/30 transition-colors duration-200">PostgreSQL</span>
-                    <span className="block bg-white/20 backdrop-blur-sm text-white px-4 py-3 rounded-xl border border-white/30 hover:bg-white/30 transition-colors duration-200">MongoDB</span>
-                    <span className="block bg-white/20 backdrop-blur-sm text-white px-4 py-3 rounded-xl border border-white/30 hover:bg-white/30 transition-colors duration-200">Docker</span>
-                    <span className="block bg-white/20 backdrop-blur-sm text-white px-4 py-3 rounded-xl border border-white/30 hover:bg-white/30 transition-colors duration-200">AWS</span>
+                    <div className="bg-white text-gray-700 px-4 py-2 rounded-lg border border-gray-200 font-medium">PostgreSQL</div>
+                    <div className="bg-white text-gray-700 px-4 py-2 rounded-lg border border-gray-200 font-medium">MongoDB</div>
+                    <div className="bg-white text-gray-700 px-4 py-2 rounded-lg border border-gray-200 font-medium">Docker</div>
+                    <div className="bg-white text-gray-700 px-4 py-2 rounded-lg border border-gray-200 font-medium">AWS</div>
                   </div>
                 </div>
               </div>
