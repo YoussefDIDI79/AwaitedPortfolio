@@ -5,9 +5,9 @@ export default function Team() {
     {
       name: "Youssef Didi",
       role: "System Administrator & Network Engineer",
-      specialization: "AI Integration Specialist",
-      description: "Expert in system administration, network infrastructure, and AI-powered solutions. Building robust, scalable systems for modern enterprises.",
-      skills: ["System Administration", "Network Security", "AI Integration", "Full Stack Development"],
+      specialization: "Backend Infrastructure Specialist",
+      description: "Expert in system administration, network infrastructure, and scalable backend solutions. Building robust, secure systems for modern web applications.",
+      skills: ["System Administration", "Network Security", "Backend Infrastructure", "Full Stack Development"],
       experience: "1+",
       projects: "15+",
       technologies: "15+",
@@ -16,9 +16,9 @@ export default function Team() {
     {
       name: "Taha Elatoui", 
       role: "Full Stack JavaScript Developer",
-      specialization: "Backend Architecture Expert & AI Engineer",
-      description: "Specialized in building scalable web applications, robust backend systems, and AI-powered solutions. Expert in performance optimization and system architecture.",
-      skills: ["JavaScript/Node.js", "Backend Architecture", "AI & Machine Learning", "System Scaling"],
+      specialization: "Backend Architecture Expert & System Architect",
+      description: "Specialized in building scalable web applications, robust backend systems, and modern frontend interfaces. Expert in performance optimization and system architecture.",
+      skills: ["JavaScript/Node.js", "Backend Architecture", "Frontend Development", "System Scaling"],
       experience: "1+",
       projects: "15+", 
       technologies: "15+",
@@ -26,10 +26,10 @@ export default function Team() {
     },
     {
       name: "Abdelmoiz Azlani",
-      role: "Data Engineering Specialist",
-      specialization: "Machine Learning Engineer & AI Integration Expert", 
-      description: "Transforming raw data into actionable insights through advanced ML algorithms and AI solutions. Building intelligent systems that drive business value.",
-      skills: ["Data Engineering", "Machine Learning", "AI & Deep Learning", "Full Stack Development"],
+      role: "Full Stack Developer",
+      specialization: "Data Management & Backend Development Expert", 
+      description: "Specialized in building data-driven applications, robust backend systems, and efficient data processing solutions. Expert in database optimization and system integration.",
+      skills: ["Full Stack Development", "Data Management", "Backend Systems", "Database Optimization"],
       experience: "1+",
       projects: "15+",
       technologies: "15+", 
@@ -37,10 +37,10 @@ export default function Team() {
     },
     {
       name: "Ilias Naoui",
-      role: "Data Engineering Enthusiast",
-      specialization: "ETL Specialist & Big Data Solutions Developer",
-      description: "Passionate about data engineering, implementing efficient ETL processes, and leveraging Big Data technologies with cloud-native solutions for scalable data pipelines.",
-      skills: ["ETL & Data Pipelines", "Big Data Technologies", "Cloud Solutions", "Full Stack Development"],
+      role: "Backend Developer",
+      specialization: "Data Processing & Cloud Solutions Developer",
+      description: "Passionate about backend development, implementing efficient data processing systems, and leveraging cloud technologies for scalable web application architectures.",
+      skills: ["Backend Development", "Data Processing", "Cloud Solutions", "Full Stack Development"],
       experience: "1+", 
       projects: "15+",
       technologies: "15+",
@@ -58,11 +58,11 @@ export default function Team() {
             Meet Our Team
           </div>
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6" data-testid="team-heading">
-            Experts in AI, Machine Learning,<br />
-            <span className="text-brand-blue">and Full-Stack Development</span>
+            Expert <span className="text-brand-blue">Full-Stack</span><br />
+            Development Team
           </h2>
           <p className="text-xl text-brand-gray max-w-3xl mx-auto">
-            We are a team of AI & Full-Stack developers passionate about innovation. Specializing in AI, Machine Learning, and modern web technologies to create intelligent digital solutions.
+            We are a team of experienced Full-Stack developers passionate about creating exceptional digital solutions using modern web technologies and best practices.
           </p>
         </div>
 

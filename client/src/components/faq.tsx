@@ -22,8 +22,8 @@ export default function FAQ() {
       answer: "Our pricing is project-based and depends on several factors:\n\n• Project complexity and scope\n• Timeline requirements\n• Required features and integrations\n• Ongoing support needs\n\nWe provide transparent, fixed-price quotes after our discovery phase. No hidden fees, and we work within your budget to deliver maximum value."
     },
     {
-      question: "What AI and ML technologies do you specialize in?",
-      answer: "We specialize in a wide range of AI/ML technologies:\n\n• Natural Language Processing (NLP)\n• Machine Learning with Python & TensorFlow\n• Computer Vision and Image Recognition\n• Predictive Analytics and Data Science\n• Chatbots and Conversational AI\n• Recommendation Systems\n\nOur team has hands-on experience building intelligent applications that solve real business problems."
+      question: "What full-stack technologies do you specialize in?",
+      answer: "We specialize in a comprehensive range of full-stack technologies:\n\n• Frontend: React, Vue.js, Next.js, TypeScript\n• Backend: Node.js, Express.js, Python, Flask\n• Databases: PostgreSQL, MongoDB, MySQL\n• Cloud: AWS, Docker, Kubernetes\n• DevOps: CI/CD, Automated Testing, Deployment\n• Mobile: React Native, Flutter\n\nOur team has hands-on experience building scalable, high-performance web applications from frontend to backend."
     },
     {
       question: "Do you work with startups or only established companies?",

@@ -1,42 +1,42 @@
-import { Globe, Smartphone, Database, Lightbulb, Cloud, Settings, Brain, BarChart3 } from "lucide-react";
+import { Globe, Smartphone, Database, Lightbulb, Cloud, Settings, Server, Code2 } from "lucide-react";
 
 export default function Services() {
   const services = [
     {
       icon: Globe,
-      title: "Web Development",
-      description: "Modern, responsive websites built with React, Vue.js, and Next.js for exceptional user experiences.",
+      title: "Frontend Development",
+      description: "Modern, responsive web applications built with React, Vue.js, and Next.js for exceptional user experiences.",
       technologies: ["React", "Vue.js", "Next.js", "TypeScript", "Tailwind CSS"]
     },
     {
-      icon: Brain,
-      title: "AI & Machine Learning",
-      description: "Custom AI solutions using Python, TensorFlow, and advanced NLP for intelligent applications.",
-      technologies: ["Python", "TensorFlow", "NLP", "Deep Learning"]
+      icon: Server,
+      title: "Backend Development",
+      description: "Robust server-side applications and APIs using Node.js, Python, and scalable database solutions.",
+      technologies: ["Node.js", "Express.js", "Python", "Flask", "PostgreSQL", "MongoDB"]
     },
     {
       icon: Database,
       title: "API Development",
-      description: "RESTful APIs and backend services with Flask, Express.js, and scalable database solutions.",
-      technologies: ["Node.js", "Express.js", "Python", "Flask", "PostgreSQL", "MongoDB"]
+      description: "RESTful APIs and GraphQL services with proper authentication, validation, and documentation.",
+      technologies: ["REST API", "GraphQL", "JWT", "API Documentation", "Swagger"]
     },
     {
-      icon: BarChart3,
-      title: "Data Analysis",
-      description: "Sentiment analysis, trend prediction, and data visualization for actionable business insights.",
-      technologies: ["Data Analytics", "Visualization", "Predictive Modeling"]
+      icon: Smartphone,
+      title: "Mobile Development",
+      description: "Cross-platform mobile applications using React Native and Flutter for iOS and Android.",
+      technologies: ["React Native", "Flutter", "Mobile UI", "Native Features"]
     },
     {
       icon: Cloud,
       title: "Cloud Solutions",
-      description: "Scalable cloud infrastructure on AWS with Docker containerization and microservices architecture.",
-      technologies: ["AWS", "Docker", "Microservices", "CI/CD"]
+      description: "Scalable cloud infrastructure deployment on AWS, Docker containerization, and CI/CD pipelines.",
+      technologies: ["AWS", "Docker", "Kubernetes", "CI/CD", "DevOps"]
     },
     {
-      icon: Settings,
+      icon: Code2,
       title: "Full-Stack Solutions",
-      description: "Complete end-to-end development from frontend interfaces to robust backend systems.",
-      technologies: ["Full-Stack", "System Architecture", "Performance Optimization"]
+      description: "Complete end-to-end development from frontend interfaces to robust backend systems and deployment.",
+      technologies: ["Full-Stack", "System Architecture", "Performance Optimization", "Security"]
     }
   ];
 

@@ -78,13 +78,13 @@ export default function Hero() {
 
           {/* Main Heading */}
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-gray-900 mb-6 leading-tight" data-testid="hero-heading">
-            AI-Powered <span className="text-brand-blue">Digital</span><br />
+            Full-Stack <span className="text-brand-blue">Digital</span><br />
             Solutions
           </h1>
 
           {/* Subtitle */}
           <p className="text-xl md:text-2xl text-brand-gray mb-12 max-w-3xl mx-auto leading-relaxed" data-testid="hero-subtitle">
-            We are a team of AI & Full-Stack developers specializing in intelligent web applications, machine learning solutions, and modern digital experiences.
+            We are a team of experienced Full-Stack developers specializing in modern web applications, scalable backend systems, and exceptional digital experiences.
           </p>
 
           {/* CTA Buttons */}
