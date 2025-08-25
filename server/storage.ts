@@ -38,7 +38,15 @@ export class MemStorage implements IStorage {
   async createContact(insertContact: InsertContact): Promise<Contact> {
     const id = randomUUID();
     const contact: Contact = { 
-      ...insertContact, 
+      ...insertContact,
+      phone: insertContact.phone ?? null,
+      company: insertContact.company ?? null,
+      projectType: insertContact.projectType ?? null,
+      services: insertContact.services ?? null,
+      budget: insertContact.budget ?? null,
+      timeline: insertContact.timeline ?? null,
+      additionalInfo: insertContact.additionalInfo ?? null,
+      isQuickForm: insertContact.isQuickForm ?? null,
       id,
       createdAt: new Date()
     };

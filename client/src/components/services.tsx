@@ -1,42 +1,42 @@
-import { Globe, Smartphone, Database, Lightbulb, Cloud, Settings } from "lucide-react";
+import { Globe, Smartphone, Database, Lightbulb, Cloud, Settings, Brain, BarChart3 } from "lucide-react";
 
 export default function Services() {
   const services = [
     {
       icon: Globe,
       title: "Web Development",
-      description: "Custom websites and web applications built with modern frameworks like React, Vue, and Node.js for optimal performance.",
-      technologies: ["React", "Node.js", "TypeScript"]
+      description: "Modern, responsive websites built with React, Vue.js, and Next.js for exceptional user experiences.",
+      technologies: ["React", "Vue.js", "Next.js", "TypeScript", "Tailwind CSS"]
     },
     {
-      icon: Smartphone,
-      title: "Mobile Apps",
-      description: "Native and cross-platform mobile applications for iOS and Android using React Native and Flutter.",
-      technologies: ["React Native", "Flutter", "Swift"]
+      icon: Brain,
+      title: "AI & Machine Learning",
+      description: "Custom AI solutions using Python, TensorFlow, and advanced NLP for intelligent applications.",
+      technologies: ["Python", "TensorFlow", "NLP", "Deep Learning"]
     },
     {
       icon: Database,
-      title: "Backend & APIs",
-      description: "Scalable backend systems, RESTful APIs, and database solutions to power your applications.",
-      technologies: ["Python", "PostgreSQL", "AWS"]
+      title: "API Development",
+      description: "RESTful APIs and backend services with Flask, Express.js, and scalable database solutions.",
+      technologies: ["Node.js", "Express.js", "Python", "Flask", "PostgreSQL", "MongoDB"]
     },
     {
-      icon: Lightbulb,
-      title: "AI Integration",
-      description: "Smart features powered by machine learning, chatbots, and AI-driven analytics for enhanced user experiences.",
-      technologies: ["TensorFlow", "OpenAI", "MLOps"]
+      icon: BarChart3,
+      title: "Data Analysis",
+      description: "Sentiment analysis, trend prediction, and data visualization for actionable business insights.",
+      technologies: ["Data Analytics", "Visualization", "Predictive Modeling"]
     },
     {
       icon: Cloud,
       title: "Cloud Solutions",
-      description: "Deployment, scaling, and maintenance of applications on cloud platforms like AWS, Azure, and Google Cloud.",
-      technologies: ["AWS", "Docker", "Kubernetes"]
+      description: "Scalable cloud infrastructure on AWS with Docker containerization and microservices architecture.",
+      technologies: ["AWS", "Docker", "Microservices", "CI/CD"]
     },
     {
       icon: Settings,
-      title: "DevOps & Maintenance",
-      description: "Continuous integration, automated testing, monitoring, and ongoing maintenance to ensure optimal performance.",
-      technologies: ["CI/CD", "Monitoring", "Testing"]
+      title: "Full-Stack Solutions",
+      description: "Complete end-to-end development from frontend interfaces to robust backend systems.",
+      technologies: ["Full-Stack", "System Architecture", "Performance Optimization"]
     }
   ];
 
