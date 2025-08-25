@@ -11,7 +11,8 @@ export default function Team() {
       experience: "1+",
       projects: "15+",
       technologies: "15+",
-      status: "Available"
+      status: "Available",
+      photo: "/images/ydidi.jpg"
     },
     {
       name: "Taha Elatoui", 
@@ -22,7 +23,8 @@ export default function Team() {
       experience: "1+",
       projects: "15+", 
       technologies: "15+",
-      status: "Available"
+      status: "Available",
+      photo: "/images/taha.jpg"
     },
     {
       name: "Abdelmoiz Azlani",
@@ -33,7 +35,8 @@ export default function Team() {
       experience: "1+",
       projects: "15+",
       technologies: "15+", 
-      status: "Available"
+      status: "Available",
+      photo: "/images/abd.jpg"
     },
     {
       name: "Ilias Naoui",
@@ -44,7 +47,8 @@ export default function Team() {
       experience: "1+", 
       projects: "15+",
       technologies: "15+",
-      status: "Available"
+      status: "Available",
+      photo: "/images/iiil.jpg"
     }
   ];
 
@@ -74,11 +78,20 @@ export default function Team() {
               className="bg-white rounded-2xl p-8 shadow-sm border border-gray-100 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group"
               data-testid={`team-member-${index}`}
             >
-              {/* Status Badge */}
-              <div className="flex items-center justify-between mb-6">
-                <div className="inline-flex items-center gap-2 bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-semibold">
-                  <span className="w-2 h-2 bg-green-500 rounded-full"></span>
-                  {member.status}
+              {/* Profile Photo and Status */}
+              <div className="flex items-start gap-4 mb-6">
+                <div className="flex-shrink-0">
+                  <img
+                    src={member.photo}
+                    alt={member.name}
+                    className="w-20 h-20 rounded-2xl object-cover border-2 border-gray-100"
+                  />
+                </div>
+                <div className="flex-grow">
+                  <div className="inline-flex items-center gap-2 bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                    <span className="w-2 h-2 bg-green-500 rounded-full"></span>
+                    {member.status}
+                  </div>
                 </div>
               </div>
 
