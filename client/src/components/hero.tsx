@@ -6,7 +6,7 @@ export default function Hero() {
 
   useEffect(() => {
     const animateCounters = () => {
-      const targets = { projects: 5, satisfaction: 98, experience: 1 };
+      const targets = { projects: 20, satisfaction: 98, experience: 1 };
       const duration = 2000;
       const steps = 100;
       const stepTime = duration / steps;
